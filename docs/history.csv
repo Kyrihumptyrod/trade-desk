@@ -74,3 +74,5 @@ pick_date,coin,side,score,entry,stop,target,status,exit_date,exit_px,result_R,co
 2026-12-04,BTC,short,-6,52960.0,58938.705688,41002.588624,open,,,,,
 2026-12-04,ETH,short,-6,1616.8,1805.642804,1239.114391,open,,,,,
 2026-12-04,SOL,short,-6,68.865,77.161756,52.271487,open,,,,,
+2026-12-04,XRP,short,-6,0.82341,0.932501,0.605228,open,,,,,
+2026-12-04,HYPE,short,-4,63.953,74.946483,41.966034,open,,,,,
