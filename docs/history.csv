@@ -77,3 +77,4 @@ pick_date,coin,side,score,entry,stop,target,status,exit_date,exit_px,result_R,co
 2026-12-04,XRP,short,-6,0.82341,0.932501,0.605228,open,,,,,
 2026-12-04,HYPE,short,-4,63.953,74.946483,41.966034,open,,,,,
 2026-12-06,BTC,short,-5,44067.0,51594.518095,29011.963809,open,,,,,
+2026-12-08,ZEC,short,-5,765.37,983.20818,329.69364,open,,,,,
