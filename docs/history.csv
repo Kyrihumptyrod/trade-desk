@@ -99,3 +99,4 @@ pick_date,coin,side,score,entry,stop,target,status,exit_date,exit_px,result_R,co
 2026-12-29,SOL,short,-6,60.197,66.757449,47.076102,open,,,,,
 2026-12-29,XRP,short,-6,0.76773,0.846289,0.610611,open,,,,,
 2027-01-01,ZEC,long,5,1008.2,840.567267,1343.465465,open,,,,,
+2027-01-02,BTC,short,-6,46979.0,51850.247193,37236.505613,open,,,,,
